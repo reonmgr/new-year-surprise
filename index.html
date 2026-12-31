@@ -26,7 +26,12 @@ h1 span{display:block;color:#ffc1d9;font-style:italic}
 button{margin-top:30px;padding:15px 25px;border:1px solid #ffd5e6;border-radius:999px;background:linear-gradient(100deg,#e76ba4,#9b70d5);color:white;font:600 14px Arial,sans-serif;letter-spacing:.5px;cursor:pointer;box-shadow:0 0 25px #e878b955;transition:.25s}
 button:hover{transform:translateY(-3px);box-shadow:0 0 35px #f7a2d5aa}
 .hidden-note{max-height:0;opacity:0;overflow:hidden;transition:max-height 1s ease,opacity .8s ease,margin .8s ease}
-.hidden-note.show{max-height:420px;opacity:1;margin-top:28px}
+.hidden-note.show{
+max-height:60vh;
+opacity:1;
+margin-top:28px;
+overflow-y:auto;
+}
 .note-inner{padding:22px;border-radius:18px;background:#ffffff0c;border:1px solid #ffffff20;color:#ffe9f1;font-size:17px;line-height:1.8}
 .signature{margin-top:23px;color:var(--gold);font-style:italic;font-size:20px}
 footer{position:relative;z-index:2;text-align:center;padding:0 15px 28px;color:#cbbdd6;font:11px Arial,sans-serif;letter-spacing:1px}
